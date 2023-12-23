@@ -2,4 +2,4 @@
 Index
 =====
 
-* `Patched QEMU for Debugging High Definition Audio <debugging-hda>`_
+* `Patched QEMU for Debugging High Definition Audio <Patched-QEMU-for-Debugging-High-Definition-Audio>`_
