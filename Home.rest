@@ -1,0 +1,5 @@
+=====
+Index
+=====
+
+* `Patched QEMU for Debugging High Definition Audio <debugging-hda>`_
