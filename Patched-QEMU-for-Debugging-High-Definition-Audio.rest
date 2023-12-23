@@ -1,0 +1,3 @@
+TODO: write detail
+
+Now please see `this <https://github.com/ryanprescott/realtek-verb-tools/wiki/How-to-sniff-verbs-from-a-Windows-sound-driver>`_, but use [hda-debug](https://github.com/linuxmetel/qemu/tree/hda-debug) branch in this repository instead of `jcs/qemu <https://github.com/jcs/qemu>`_.
